@@ -1,0 +1,23 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.content {
+    height: 300px;
+    background-color: #ccff33;
+
+    
+    width: clamp(300px, 100%, 800px);
+}

@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.wrapper {
+    text-align: center;
+}
+
+
+.content span {
+    padding: 25px 45px;
+    border-radius: 12px;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.big {
+    display: inline-block;
+    background-color: #b8ff8c;
+}
+
+.small {
+    display: none;
+    background-color: #ffc8c8;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .big {
+        display: none;
+    }
+    .small {
+        display: inline-block;
+    }
+}
